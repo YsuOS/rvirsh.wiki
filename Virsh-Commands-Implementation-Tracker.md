@@ -43,6 +43,24 @@
 - [ ] pool-create-as
 - [ ] pool-set-metadata
 - [ ] pool-list-all
+- [ ] storage
+- [ ] storage-attach
+- [ ] storage-detach
+- [ ] storage-pool-define
+- [ ] storage-pool-edit
+- [ ] storage-pool-undefine
+- [ ] storage-volume-info
+- [ ] storage-volume-create
+- [ ] storage-volume-delete
+- [ ] storage-volume-clone
+- [ ] storage-volume-resize
+- [ ] storage-volume-rename
+- [ ] storage-volume-snapshot
+- [ ] storage-volume-snapshot-list
+- [ ] storage-volume-snapshot-info
+- [ ] storage-volume-snapshot-delete
+- [ ] storage-volume-snapshot-create
+- [ ] storage-volume-snapshot-revert
 
 ### Network Management
 - [ ] net-create
@@ -96,6 +114,7 @@
 - [ ] nodedev-reset
 
 ### Miscellaneous
+- [ ] cancel
 - [ ] uri
 - [ ] connect
 - [ ] disconnect
