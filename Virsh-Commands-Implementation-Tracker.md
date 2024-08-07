@@ -1,4 +1,6 @@
 # virsh v10.1.0
+- `-` means not-implement
+
 - [ ] **Domain Management** (help keyword 'domain'):
   - [ ] attach-device                  attach device from an XML file
   - [ ] attach-disk                    attach disk device
@@ -297,11 +299,11 @@
   - [ ] `vol-upload` - upload file contents to a volume
   - [ ] `vol-wipe` - wipe a vol
 
-- [ ] **Virsh itself (help keyword 'virsh'):**
-  - [ ] `cd` - change the current directory
-  - [ ] `echo` - echo arguments. Used for internal testing
-  - [ ] `exit` - quit this interactive terminal
+- [x] **Virsh itself (help keyword 'virsh'):**
+  - [x] cd - 
+  - [x] echo - 
+  - [x] exit - 
   - [x] help
-  - [ ] `pwd` - print the current directory
-  - [ ] `quit` - quit this interactive terminal
-  - [ ] `connect` - (re)connect to hypervisor
+  - [x] pwd - 
+  - [x] quit - 
+  - [x] connect - 
