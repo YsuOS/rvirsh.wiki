@@ -286,7 +286,7 @@
   - [ ] `vol-create-as` - create a volume from a set of args
   - [ ] `vol-create` - create a vol from an XML file
   - [ ] `vol-create-from` - create a vol, using another volume as input
-  - [ ] `vol-delete` - delete a vol
+  - [x] vol-delete
   - [ ] `vol-download` - download volume contents to a file
   - [ ] `vol-dumpxml` - vol information in XML
   - [ ] `vol-info` - storage vol information
