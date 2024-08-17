@@ -98,7 +98,7 @@
   - [x] start
   - [ ] suspend                        suspend a domain
   - [ ] ttyconsole                     tty console
-  - [ ] undefine                       undefine a domain
+  - [x] undefine -> delete (undefine + vol-delete + snapshot-delete)
   - [ ] update-device                  update device from an XML file
   - [ ] update-memory-device           update memory device of a domain
   - [ ] vcpucount                      domain vcpu counts
