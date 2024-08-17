@@ -246,7 +246,7 @@
   - [ ] `snapshot-create` - Create a snapshot from XML
   - [ ] `snapshot-create-as` - Create a snapshot from a set of args
   - [ ] `snapshot-current` - Get or set the current snapshot
-  - [ ] `snapshot-delete` - Delete a domain snapshot
+  - [x] snapshot-delete
   - [ ] `snapshot-dumpxml` - Dump XML for a domain snapshot
   - [ ] `snapshot-edit` - edit XML for a snapshot
   - [ ] `snapshot-info` - snapshot information
