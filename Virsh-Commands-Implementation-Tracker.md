@@ -291,7 +291,7 @@
   - [ ] `vol-dumpxml` - vol information in XML
   - [ ] `vol-info` - storage vol information
   - [ ] `vol-key` - returns the volume key for a given volume name or path
-  - [ ] `vol-list` - list vols
+  - [x] vol-list
   - [ ] `vol-name` - returns the volume name for a given volume key or path
   - [ ] `vol-path` - returns the volume path for a given volume name or key
   - [ ] `vol-pool` - returns the storage pool for a given volume key or path
