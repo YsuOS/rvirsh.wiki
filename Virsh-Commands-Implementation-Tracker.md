@@ -272,7 +272,7 @@
   - [ ] `pool-dumpxml` - pool information in XML
   - [ ] `pool-edit` - edit XML configuration for a storage pool
   - [ ] `pool-info` - storage pool information
-  - [ ] `pool-list` - list pools
+  - [x] pool-list
   - [ ] `pool-name` - convert a pool UUID to pool name
   - [ ] `pool-refresh` - refresh a pool
   - [ ] `pool-start` - start a (previously defined) inactive pool
