@@ -94,7 +94,7 @@
   - [ ] setmaxmem                      change maximum memory limit
   - [ ] setmem                         change memory allocation
   - [ ] setvcpus                       change number of virtual CPUs
-  - [ ] shutdown                       gracefully shutdown a domain
+  - [x] shutdown                       gracefully shutdown a domain
   - [x] start
   - [ ] suspend                        suspend a domain
   - [ ] ttyconsole                     tty console
