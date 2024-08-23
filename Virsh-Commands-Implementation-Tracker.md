@@ -96,7 +96,7 @@
   - [ ] setvcpus                       change number of virtual CPUs
   - [x] shutdown
   - [x] start
-  - [ ] suspend                        suspend a domain
+  - [x] suspend
   - [ ] ttyconsole                     tty console
   - [x] undefine
   - [ ] update-device                  update device from an XML file
