@@ -81,7 +81,7 @@
   - [ ] reboot                         reboot a domain
   - [ ] reset                          reset a domain
   - [ ] restore                        restore a domain from a saved state in a file
-  - [ ] resume                         resume a domain
+  - [x] resume
   - [ ] save                           save a domain state to a file
   - [ ] save-image-define              redefine the XML for a domain's saved state file
   - [ ] save-image-dumpxml             saved state domain information in XML
