@@ -78,7 +78,7 @@
   - [ ] qemu-monitor-event             QEMU Monitor Events
   - [ ] qemu-agent-command             QEMU Guest Agent Command
   - [ ] guest-agent-timeout            Set the guest agent timeout
-  - [x] reboot                         reboot a domain
+  - [x] reboot
   - [ ] reset                          reset a domain
   - [ ] restore                        restore a domain from a saved state in a file
   - [x] resume
