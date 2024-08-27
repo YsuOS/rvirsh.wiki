@@ -79,7 +79,7 @@
   - [ ] qemu-agent-command             QEMU Guest Agent Command
   - [ ] guest-agent-timeout            Set the guest agent timeout
   - [x] reboot
-  - [ ] reset                          reset a domain
+  - [x] reset                          
   - [ ] restore                        restore a domain from a saved state in a file
   - [x] resume
   - [ ] save                           save a domain state to a file
