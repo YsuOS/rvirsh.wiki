@@ -250,7 +250,7 @@
   - [ ] `snapshot-dumpxml` - Dump XML for a domain snapshot
   - [ ] `snapshot-edit` - edit XML for a snapshot
   - [ ] `snapshot-info` - snapshot information
-  - [ ] `snapshot-list` - List snapshots for a domain
+  - [x] `snapshot-list` - List snapshots for a domain
   - [ ] `snapshot-parent` - Get the name of the parent of a snapshot
   - [ ] `snapshot-revert` - Revert a domain to a snapshot
 
