@@ -30,7 +30,7 @@
   - [ ] domfsinfo                      Get information of domain's mounted filesystems.
   - [ ] domfstrim                      Invoke fstrim on domain's mounted filesystems.
   - [ ] domhostname                    print the domain's hostname
-  - [ ] domid                          convert a domain name or UUID to domain id
+  - [x] domid
   - [ ] domif-setlink                  set link state of a virtual interface
   - [ ] domiftune                      get/set parameters of a virtual interface
   - [ ] domjobabort                    abort active domain job
@@ -41,7 +41,7 @@
   - [ ] domrename                      rename a domain
   - [ ] dompmsuspend                   suspend a domain gracefully using power management functions
   - [ ] dompmwakeup                    wakeup a domain from pmsuspended state
-  - [ ] domuuid                        convert a domain name or id to domain UUID
+  - [x] domuuid
   - [ ] domxml-from-native             Convert native config to domain XML
   - [ ] domxml-to-native               Convert domain XML to native config
   - [ ] dump                           dump the core of a domain to a file for analysis
