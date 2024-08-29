@@ -123,7 +123,7 @@
   - [ ] domifaddr                      Get network interfaces' addresses for a running domain
   - [ ] domiflist                      list all domain virtual interfaces
   - [ ] domifstat                      get network interface stats for a domain
-  - [x] dominfo -> info
+  - [x] dominfo
   - [ ] dommemstat                     get memory statistics for a domain
   - [ ] domstate                       domain state
   - [ ] domstats                       get statistics about one or multiple domains
