@@ -5,7 +5,7 @@
   - [ ] attach-device                  attach device from an XML file
   - [ ] attach-disk                    attach disk device
   - [ ] attach-interface               attach network interface
-  - [ ] autostart                      autostart a domain
+  - [x] autostart
   - [ ] blkdeviotune                   Set or query a block device I/O tuning parameters.
   - [ ] blkiotune                      Get or set blkio parameters
   - [ ] blockcommit                    Start a block commit operation.
