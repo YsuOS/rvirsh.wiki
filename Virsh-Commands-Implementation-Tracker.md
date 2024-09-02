@@ -289,7 +289,7 @@
   - [x] vol-delete
   - [ ] `vol-download` - download volume contents to a file
   - [ ] `vol-dumpxml` - vol information in XML
-  - [ ] `vol-info` - storage vol information
+  - [x] vol-info
   - [ ] `vol-key` - returns the volume key for a given volume name or path
   - [x] vol-list
   - [ ] `vol-name` - returns the volume name for a given volume key or path
