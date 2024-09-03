@@ -271,7 +271,7 @@
   - [ ] `pool-destroy` - destroy (stop) a pool
   - [ ] `pool-dumpxml` - pool information in XML
   - [ ] `pool-edit` - edit XML configuration for a storage pool
-  - [ ] `pool-info` - storage pool information
+  - [x] pool-info
   - [x] pool-list
   - [ ] `pool-name` - convert a pool UUID to pool name
   - [ ] `pool-refresh` - refresh a pool
