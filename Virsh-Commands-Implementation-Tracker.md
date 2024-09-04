@@ -154,7 +154,7 @@
   - [ ] `nodesevinfo` - node SEV information
   - [ ] `nodesuspend` - suspend the host node for a given time duration
   - [ ] `sysinfo` - print the hypervisor sysinfo
-  - [ ] `uri` - print the hypervisor canonical URI
+  - [x] uri
   - [x] version
 
 - [ ] **Checkpoint (help keyword 'checkpoint'):**
