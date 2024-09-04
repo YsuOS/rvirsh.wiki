@@ -142,7 +142,7 @@
   - [ ] `domcapabilities` - domain capabilities
   - [ ] `freecell` - NUMA free memory
   - [ ] `freepages` - NUMA free pages
-  - [ ] `hostname` - print the hypervisor hostname
+  - [x] hostname
   - [ ] `hypervisor-cpu-baseline` - compute baseline CPU usable by a specific hypervisor
   - [ ] `hypervisor-cpu-compare` - compare a CPU with the CPU created by a hypervisor on the host
   - [ ] `maxvcpus` - connection vcpu maximum
