@@ -155,7 +155,7 @@
   - [ ] `nodesuspend` - suspend the host node for a given time duration
   - [ ] `sysinfo` - print the hypervisor sysinfo
   - [ ] `uri` - print the hypervisor canonical URI
-  - [ ] `version` - show version
+  - [x] version
 
 - [ ] **Checkpoint (help keyword 'checkpoint'):**
   - [ ] `checkpoint-create` - Create a checkpoint from XML
