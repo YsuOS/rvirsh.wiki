@@ -273,7 +273,7 @@
   - [ ] `pool-edit` - edit XML configuration for a storage pool
   - [x] pool-info
   - [x] pool-list
-  - [ ] `pool-name` - convert a pool UUID to pool name
+  - [x] pool-name - 
   - [x] pool-refresh
   - [ ] `pool-start` - start a (previously defined) inactive pool
   - [ ] `pool-undefine` - undefine an inactive pool
