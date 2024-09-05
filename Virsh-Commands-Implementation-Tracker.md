@@ -149,7 +149,7 @@
   - [ ] `node-memory-tune` - Get or set node memory parameters
   - [ ] `nodecpumap` - node cpu map
   - [ ] `nodecpustats` - Prints cpu stats of the node.
-  - [ ] `nodeinfo` - node information
+  - [x] nodeinfo -> hostinfo
   - [ ] `nodememstats` - Prints memory stats of the node.
   - [ ] `nodesevinfo` - node SEV information
   - [ ] `nodesuspend` - suspend the host node for a given time duration
