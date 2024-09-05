@@ -288,11 +288,11 @@
   - [ ] `vol-create-from` - create a vol, using another volume as input
   - [x] vol-delete
   - [ ] `vol-download` - download volume contents to a file
-  - [ ] `vol-dumpxml` - vol information in XML
+  - [x] vol-dumpxml
   - [x] vol-info
   - [x] vol-key
   - [x] vol-list
-  - [ ] `vol-name` - returns the volume name for a given volume key or path
+  - [x] vol-name -
   - [x] vol-path
   - [ ] `vol-pool` - returns the storage pool for a given volume key or path
   - [ ] `vol-resize` - resize a vol
