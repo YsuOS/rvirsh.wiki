@@ -290,10 +290,10 @@
   - [ ] `vol-download` - download volume contents to a file
   - [ ] `vol-dumpxml` - vol information in XML
   - [x] vol-info
-  - [ ] `vol-key` - returns the volume key for a given volume name or path
+  - [x] vol-key
   - [x] vol-list
   - [ ] `vol-name` - returns the volume name for a given volume key or path
-  - [ ] `vol-path` - returns the volume path for a given volume name or key
+  - [x] vol-path
   - [ ] `vol-pool` - returns the storage pool for a given volume key or path
   - [ ] `vol-resize` - resize a vol
   - [ ] `vol-upload` - upload file contents to a volume
