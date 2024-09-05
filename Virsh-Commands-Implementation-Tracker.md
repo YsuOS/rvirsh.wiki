@@ -294,7 +294,7 @@
   - [x] vol-list
   - [x] vol-name -
   - [x] vol-path
-  - [ ] `vol-pool` - returns the storage pool for a given volume key or path
+  - [x] vol-pool
   - [ ] `vol-resize` - resize a vol
   - [ ] `vol-upload` - upload file contents to a volume
   - [ ] `vol-wipe` - wipe a vol
