@@ -274,7 +274,7 @@
   - [x] pool-info
   - [x] pool-list
   - [ ] `pool-name` - convert a pool UUID to pool name
-  - [ ] `pool-refresh` - refresh a pool
+  - [x] pool-refresh
   - [ ] `pool-start` - start a (previously defined) inactive pool
   - [ ] `pool-undefine` - undefine an inactive pool
   - [ ] `pool-uuid` - convert a pool name to pool UUID
