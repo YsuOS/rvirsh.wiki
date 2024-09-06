@@ -276,7 +276,7 @@
   - [x] pool-name - 
   - [x] pool-refresh
   - [ ] `pool-start` - start a (previously defined) inactive pool
-  - [ ] `pool-undefine` - undefine an inactive pool
+  - [x] pool-undefine
   - [x] pool-uuid
   - [ ] `pool-event` - Storage Pool Events
   - [ ] `pool-capabilities` - storage pool capabilities
