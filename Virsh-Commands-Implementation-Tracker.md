@@ -269,7 +269,7 @@
   - [ ] `pool-define` - define an inactive persistent storage pool or modify an existing persistent one from an XML file
   - [x] pool-delete
   - [x] pool-destroy -> pool-stop
-  - [ ] `pool-dumpxml` - pool information in XML
+  - [x] pool-dumpxml
   - [ ] `pool-edit` - edit XML configuration for a storage pool
   - [x] pool-info
   - [x] pool-list
