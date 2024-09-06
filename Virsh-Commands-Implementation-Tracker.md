@@ -267,7 +267,7 @@
   - [ ] `pool-create` - create a pool from an XML file
   - [ ] `pool-define-as` - define a pool from a set of args
   - [ ] `pool-define` - define an inactive persistent storage pool or modify an existing persistent one from an XML file
-  - [ ] `pool-delete` - delete a pool
+  - [x] pool-delete
   - [x] pool-destroy -> pool-stop
   - [ ] `pool-dumpxml` - pool information in XML
   - [ ] `pool-edit` - edit XML configuration for a storage pool
