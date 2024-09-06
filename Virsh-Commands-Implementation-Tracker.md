@@ -297,7 +297,7 @@
   - [x] vol-pool
   - [ ] `vol-resize` - resize a vol
   - [ ] `vol-upload` - upload file contents to a volume
-  - [ ] `vol-wipe` - wipe a vol
+  - [x] vol-wipe
 
 - [x] **Virsh itself (help keyword 'virsh'):**
   - [x] cd - 
