@@ -261,7 +261,7 @@
 - [ ] **Storage Pool (help keyword 'pool'):**
   - [ ] `find-storage-pool-sources-as` - find potential storage pool sources
   - [ ] `find-storage-pool-sources` - discover potential storage pool sources
-  - [ ] `pool-autostart` - autostart a pool
+  - [x] pool-autostart -> pool-autostart/pool-noautostart
   - [ ] `pool-build` - build a pool
   - [ ] `pool-create-as` - create a pool from a set of args
   - [ ] `pool-create` - create a pool from an XML file
