@@ -251,7 +251,7 @@
   - [ ] `snapshot-edit` - edit XML for a snapshot
   - [x] snapshot-info
   - [x] snapshot-list
-  - [ ] `snapshot-parent` - Get the name of the parent of a snapshot
+  - [x] snapshot-parent
   - [ ] `snapshot-revert` - Revert a domain to a snapshot
 
 - [ ] **Backup (help keyword 'backup'):**
