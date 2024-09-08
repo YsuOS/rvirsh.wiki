@@ -125,7 +125,7 @@
   - [ ] domifstat                      get network interface stats for a domain
   - [x] dominfo
   - [ ] dommemstat                     get memory statistics for a domain
-  - [ ] domstate                       domain state
+  - [x] domstate
   - [ ] domstats                       get statistics about one or multiple domains
   - [ ] domtime                        domain time
   - [x] list
