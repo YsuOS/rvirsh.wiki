@@ -207,11 +207,11 @@
   - [ ] `net-info` - network information
   - [x] net-list
   - [ ] `net-metadata` - show or set network's custom XML metadata
-  - [ ] `net-name` - convert a network UUID to network name
+  - [x] net-name -
   - [ ] `net-start` - start a (previously defined) inactive network
   - [ ] `net-undefine` - undefine a persistent network
   - [ ] `net-update` - update parts of an existing network's configuration
-  - [ ] `net-uuid` - convert a network name to network UUID
+  - [x] net-uuid
   - [ ] `net-port-list` - list network ports
   - [ ] `net-port-create` - create a network port from an XML file
   - [ ] `net-port-dumpxml` - network port information in XML
