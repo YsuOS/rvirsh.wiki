@@ -205,7 +205,7 @@
   - [ ] `net-edit` - edit XML configuration for a network
   - [ ] `net-event` - Network Events
   - [ ] `net-info` - network information
-  - [ ] `net-list` - list networks
+  - [x] net-list
   - [ ] `net-metadata` - show or set network's custom XML metadata
   - [ ] `net-name` - convert a network UUID to network name
   - [ ] `net-start` - start a (previously defined) inactive network
