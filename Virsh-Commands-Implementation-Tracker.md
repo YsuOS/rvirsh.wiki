@@ -195,13 +195,13 @@
   - [ ] `nwfilter-binding-list` - list network filter bindings
 
 - [ ] **Networking (help keyword 'network'):**
-  - [ ] `net-autostart` - autostart a network
+  - [x] net-autostart -> net-autostart/noautostart
   - [ ] `net-create` - create a network from an XML file
   - [ ] `net-define` - define an inactive persistent virtual network or modify an existing persistent one from an XML file
   - [ ] `net-desc` - show or set network's description or title
   - [ ] `net-destroy` - destroy (stop) a network
   - [ ] `net-dhcp-leases` - print lease info for a given network
-  - [ ] `net-dumpxml` - network information in XML
+  - [x] net-dumpxml
   - [ ] `net-edit` - edit XML configuration for a network
   - [ ] `net-event` - Network Events
   - [x] net-info
