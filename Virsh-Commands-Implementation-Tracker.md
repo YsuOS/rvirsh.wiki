@@ -42,8 +42,8 @@
   - [ ] dompmsuspend                   suspend a domain gracefully using power management functions
   - [ ] dompmwakeup                    wakeup a domain from pmsuspended state
   - [x] domuuid
-  - [ ] domxml-from-native             Convert native config to domain XML
-  - [ ] domxml-to-native               Convert domain XML to native config
+  - [x] domxml-from-native -
+  - [x] domxml-to-native -
   - [ ] dump                           dump the core of a domain to a file for analysis
   - [x] dumpxml
   - [ ] edit                           edit XML configuration for a domain
