@@ -45,7 +45,7 @@
   - [ ] domxml-from-native             Convert native config to domain XML
   - [ ] domxml-to-native               Convert domain XML to native config
   - [ ] dump                           dump the core of a domain to a file for analysis
-  - [ ] dumpxml                        domain information in XML
+  - [x] dumpxml
   - [ ] edit                           edit XML configuration for a domain
   - [ ] get-user-sshkeys               list authorized SSH keys for given user (via agent)
   - [ ] inject-nmi                     Inject NMI to the guest
