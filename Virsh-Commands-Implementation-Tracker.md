@@ -159,7 +159,7 @@
 
 - [ ] **Checkpoint (help keyword 'checkpoint'):**
   - [ ] `checkpoint-create` - Create a checkpoint from XML
-  - [ ] `checkpoint-create-as` - Create a checkpoint from a set of args
+  - [x] checkpoint-create-as -
   - [ ] `checkpoint-delete` - Delete a domain checkpoint
   - [ ] `checkpoint-dumpxml` - Dump XML for a domain checkpoint
   - [ ] `checkpoint-edit` - edit XML for a checkpoint
@@ -244,7 +244,7 @@
 
 - [ ] **Snapshot (help keyword 'snapshot'):**
   - [ ] `snapshot-create` - Create a snapshot from XML
-  - [ ] `snapshot-create-as` - Create a snapshot from a set of args
+  - [x] snapshot-create-as -
   - [ ] `snapshot-current` - Get or set the current snapshot
   - [x] snapshot-delete
   - [x] snapshot-dumpxml
@@ -263,9 +263,9 @@
   - [ ] `find-storage-pool-sources` - discover potential storage pool sources
   - [x] pool-autostart -> pool-autostart/pool-noautostart
   - [ ] `pool-build` - build a pool
-  - [ ] `pool-create-as` - create a pool from a set of args
+  - [x] pool-create-as -
   - [ ] `pool-create` - create a pool from an XML file
-  - [ ] `pool-define-as` - define a pool from a set of args
+  - [x] pool-define-as -
   - [ ] `pool-define` - define an inactive persistent storage pool or modify an existing persistent one from an XML file
   - [x] pool-delete
   - [x] pool-destroy -> pool-stop
@@ -283,7 +283,7 @@
 
 - [ ] **Storage Volume (help keyword 'volume'):**
   - [ ] `vol-clone` - clone a volume
-  - [ ] `vol-create-as` - create a volume from a set of args
+  - [x] vol-create-as -
   - [ ] `vol-create` - create a vol from an XML file
   - [ ] `vol-create-from` - create a vol, using another volume as input
   - [x] vol-delete
