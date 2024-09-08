@@ -204,7 +204,7 @@
   - [ ] `net-dumpxml` - network information in XML
   - [ ] `net-edit` - edit XML configuration for a network
   - [ ] `net-event` - Network Events
-  - [ ] `net-info` - network information
+  - [x] net-info
   - [x] net-list
   - [ ] `net-metadata` - show or set network's custom XML metadata
   - [x] net-name -
