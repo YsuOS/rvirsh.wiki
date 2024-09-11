@@ -199,7 +199,7 @@
   - [ ] `net-create` - create a network from an XML file
   - [ ] `net-define` - define an inactive persistent virtual network or modify an existing persistent one from an XML file
   - [ ] `net-desc` - show or set network's description or title
-  - [ ] `net-destroy` - destroy (stop) a network
+  - [x] net-destroy -> net-stop
   - [ ] `net-dhcp-leases` - print lease info for a given network
   - [x] net-dumpxml
   - [ ] `net-edit` - edit XML configuration for a network
