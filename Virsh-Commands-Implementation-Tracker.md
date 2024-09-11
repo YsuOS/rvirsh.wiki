@@ -208,8 +208,8 @@
   - [x] net-list
   - [ ] `net-metadata` - show or set network's custom XML metadata
   - [x] net-name -
-  - [ ] `net-start` - start a (previously defined) inactive network
-  - [ ] `net-undefine` - undefine a persistent network
+  - [x] net-start
+  - [x] net-undefine
   - [ ] `net-update` - update parts of an existing network's configuration
   - [x] net-uuid
   - [ ] `net-port-list` - list network ports
