@@ -17,7 +17,7 @@
   - [ ] console                        connect to the guest console
   - [ ] cpu-stats                      show domain cpu statistics
   - [ ] create                         create a domain from an XML file
-  - [ ] define                         define (but don't start) a domain from an XML file
+  - [x] define
   - [ ] desc                           show or set domain's description or title
   - [x] destroy -> poweroff
   - [ ] detach-device                  detach device from an XML file
