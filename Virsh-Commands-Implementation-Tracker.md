@@ -29,7 +29,7 @@
   - [ ] domfsthaw                      Thaw domain's mounted filesystems.
   - [ ] domfsinfo                      Get information of domain's mounted filesystems.
   - [ ] domfstrim                      Invoke fstrim on domain's mounted filesystems.
-  - [ ] domhostname                    print the domain's hostname
+  - [x] domhostname -
   - [x] domid
   - [ ] domif-setlink                  set link state of a virtual interface
   - [ ] domiftune                      get/set parameters of a virtual interface
