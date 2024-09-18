@@ -285,7 +285,7 @@
   - [ ] `vol-clone` - clone a volume
   - [x] vol-create-as -
   - [x] vol-create
-  - [x] vol-create -
+  - [x] vol-create-from -
   - [x] vol-delete
   - [ ] `vol-download` - download volume contents to a file
   - [x] vol-dumpxml
