@@ -264,9 +264,9 @@
   - [x] pool-autostart -> pool-autostart/pool-noautostart
   - [ ] `pool-build` - build a pool
   - [x] pool-create-as -
-  - [ ] `pool-create` - create a pool from an XML file
+  - [x] pool-create
   - [x] pool-define-as -
-  - [ ] `pool-define` - define an inactive persistent storage pool or modify an existing persistent one from an XML file
+  - [x] pool-define
   - [x] pool-delete
   - [x] pool-destroy -> pool-stop
   - [x] pool-dumpxml
@@ -275,7 +275,7 @@
   - [x] pool-list
   - [x] pool-name - 
   - [x] pool-refresh
-  - [ ] `pool-start` - start a (previously defined) inactive pool
+  - [x] pool-start
   - [x] pool-undefine
   - [x] pool-uuid
   - [ ] `pool-event` - Storage Pool Events
