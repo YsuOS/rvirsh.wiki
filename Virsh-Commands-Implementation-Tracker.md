@@ -16,7 +16,7 @@
   - [ ] change-media                   Change media of CD or floppy drive
   - [ ] console                        connect to the guest console
   - [ ] cpu-stats                      show domain cpu statistics
-  - [ ] create                         create a domain from an XML file
+  - [x] create -> run
   - [x] define
   - [ ] desc                           show or set domain's description or title
   - [x] destroy -> poweroff
