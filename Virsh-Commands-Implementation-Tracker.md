@@ -284,8 +284,8 @@
 - [ ] **Storage Volume (help keyword 'volume'):**
   - [ ] `vol-clone` - clone a volume
   - [x] vol-create-as -
-  - [ ] `vol-create` - create a vol from an XML file
-  - [ ] `vol-create-from` - create a vol, using another volume as input
+  - [x] vol-create
+  - [x] vol-create -
   - [x] vol-delete
   - [ ] `vol-download` - download volume contents to a file
   - [x] vol-dumpxml
