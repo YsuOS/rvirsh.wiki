@@ -18,7 +18,7 @@
   - [ ] cpu-stats                      show domain cpu statistics
   - [x] create -> run
   - [x] define
-  - [ ] desc                           show or set domain's description or title
+  - [x] desc -
   - [x] destroy -> poweroff
   - [ ] detach-device                  detach device from an XML file
   - [ ] detach-device-alias            detach device from an alias
@@ -198,7 +198,7 @@
   - [x] net-autostart -> net-autostart/noautostart
   - [x] net-create
   - [x] net-define
-  - [ ] `net-desc` - show or set network's description or title
+  - [x] net-desc - 
   - [x] net-destroy -> net-stop
   - [ ] `net-dhcp-leases` - print lease info for a given network
   - [x] net-dumpxml
