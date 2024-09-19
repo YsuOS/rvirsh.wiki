@@ -196,8 +196,8 @@
 
 - [ ] **Networking (help keyword 'network'):**
   - [x] net-autostart -> net-autostart/noautostart
-  - [ ] `net-create` - create a network from an XML file
-  - [ ] `net-define` - define an inactive persistent virtual network or modify an existing persistent one from an XML file
+  - [x] net-create
+  - [x] net-define
   - [ ] `net-desc` - show or set network's description or title
   - [x] net-destroy -> net-stop
   - [ ] `net-dhcp-leases` - print lease info for a given network
