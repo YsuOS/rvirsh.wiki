@@ -245,14 +245,14 @@
 - [ ] **Snapshot (help keyword 'snapshot'):**
   - [x] snapshot-create
   - [x] snapshot-create-as -
-  - [x] snapshot-current -> snapshot-current/snapshot-set
+  - [x] snapshot-current
   - [x] snapshot-delete
   - [x] snapshot-dumpxml
   - [ ] `snapshot-edit` - edit XML for a snapshot
   - [x] snapshot-info
   - [x] snapshot-list
   - [x] snapshot-parent
-  - [ ] `snapshot-revert` - Revert a domain to a snapshot
+  - [x] snapshot-revert
 
 - [ ] **Backup (help keyword 'backup'):**
   - [ ] `backup-begin` - Start a disk backup of a live domain
