@@ -243,9 +243,9 @@
   - [ ] `secret-undefine` - undefine a secret
 
 - [ ] **Snapshot (help keyword 'snapshot'):**
-  - [ ] `snapshot-create` - Create a snapshot from XML
+  - [x] snapshot-create
   - [x] snapshot-create-as -
-  - [x] snapshot-current
+  - [x] snapshot-current -> snapshot-current/snapshot-set
   - [x] snapshot-delete
   - [x] snapshot-dumpxml
   - [ ] `snapshot-edit` - edit XML for a snapshot
