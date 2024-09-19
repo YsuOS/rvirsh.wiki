@@ -245,7 +245,7 @@
 - [ ] **Snapshot (help keyword 'snapshot'):**
   - [ ] `snapshot-create` - Create a snapshot from XML
   - [x] snapshot-create-as -
-  - [ ] `snapshot-current` - Get or set the current snapshot
+  - [x] snapshot-current
   - [x] snapshot-delete
   - [x] snapshot-dumpxml
   - [ ] `snapshot-edit` - edit XML for a snapshot
