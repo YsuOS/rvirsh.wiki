@@ -212,10 +212,10 @@
   - [x] net-undefine
   - [ ] `net-update` - update parts of an existing network's configuration
   - [x] net-uuid
-  - [ ] `net-port-list` - list network ports
-  - [ ] `net-port-create` - create a network port from an XML file
-  - [ ] `net-port-dumpxml` - network port information in XML
-  - [ ] `net-port-delete` - delete the specified network port
+  - [x] net-port-list - 
+  - [x] net-port-create - 
+  - [x] net-port-dumpxml - 
+  - [x] net-port-delete - 
 
 - [ ] **Node Device (help keyword 'nodedev'):**
   - [ ] `nodedev-create` - create a device defined by an XML file on the node
