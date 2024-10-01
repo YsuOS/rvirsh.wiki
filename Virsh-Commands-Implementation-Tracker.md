@@ -16,7 +16,7 @@
   - [ ] change-media                   Change media of CD or floppy drive
   - [ ] console                        connect to the guest console
   - [ ] cpu-stats                      show domain cpu statistics
-  - [x] create -> run
+  - [x] create
   - [x] define
   - [x] desc -
   - [x] destroy -> poweroff
