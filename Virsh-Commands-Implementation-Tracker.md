@@ -282,7 +282,7 @@
   - [ ] `pool-capabilities` - storage pool capabilities
 
 - [ ] **Storage Volume (help keyword 'volume'):**
-  - [ ] `vol-clone` - clone a volume
+  - [x] vol-clone
   - [x] vol-create-as -
   - [x] vol-create
   - [x] vol-create-from -
