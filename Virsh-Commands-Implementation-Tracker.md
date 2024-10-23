@@ -14,7 +14,7 @@
   - [ ] blockpull                      Populate a disk from its backing image.
   - [ ] blockresize                    Resize block device of domain.
   - [ ] change-media                   Change media of CD or floppy drive
-  - [ ] console                        connect to the guest console
+  - [x] console
   - [ ] cpu-stats                      show domain cpu statistics
   - [x] create
   - [x] define
